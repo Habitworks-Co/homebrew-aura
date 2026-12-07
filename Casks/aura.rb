@@ -1,6 +1,6 @@
 cask "aura" do
   version "1.6.0"
-  sha256 "d4398d5ec5ea28a0596b627c88f79fb484541a5d812aef9c83295a9096674061"
+  sha256 "cab30429e70445be786aac657efca32e4cb28ba1d43cbb7ac7b385fdf2044c2f"
 
   url "https://aura.habitworks.co/releases/Aura-#{version}.dmg"
   name "Aura"
